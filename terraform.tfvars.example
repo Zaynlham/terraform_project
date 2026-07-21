@@ -1,0 +1,12 @@
+# Copy this file to terraform.tfvars and change values for your AWS account.
+region       = "ap-south-1"
+project_name = "terraform-learning"
+environment  = "dev"
+
+# Keep this false while practising init, validate, fmt, and plan.
+# Change to true only after configuring AWS credentials and reviewing the plan.
+create_ec2 = false
+
+# Optional: enable tightly scoped SSH access (never use 0.0.0.0/0).
+# allow_ssh       = true
+# ssh_ingress_cidr = "203.0.113.10/32"

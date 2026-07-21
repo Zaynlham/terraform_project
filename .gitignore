@@ -1,0 +1,11 @@
+# Terraform working files and state can contain infrastructure identifiers and secrets.
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Local configuration often contains account-specific or sensitive values.
+*.tfvars
+!terraform.tfvars.example
+*.tfplan
